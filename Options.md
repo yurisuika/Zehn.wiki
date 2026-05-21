@@ -63,235 +63,235 @@ The default config. One important step you must do if using SFP is to set `enabl
 ### Theme
 
 #### Color Mode
-##### (theme > mode)
-###### Choose your color. Auto mode will select either light or dark mode based on your system settings.
 
-```
-- Auto
-- Dark
-- Light
-```
+_(theme > mode)_
+
+> Choose your color. Auto mode will select either light or dark mode based on your system settings.
+> 
+> - [x] Auto
+> - [ ] Dark
+> - [ ] Light
 
 #### Transparency Effects
-##### (theme > transparency)
-###### Windows and surfaces appear translucent. Enables support for Reveal and Acrylic effects. Acrylic blurs behind supported windows when DWMX plugin is enabled.
+_(theme > transparency)_
 
-```
-- True
-- False
-```
+
+> Windows and surfaces appear translucent. Enables support for Reveal and Acrylic effects. Acrylic blurs behind supported windows when DWMX plugin is enabled.
+> 
+> - [x] True
+> - [ ] False
 
 #### Accent Color
-##### (theme > accent > borders)
-###### Show accent color on focused window borders.
 
-```
-- True
-- False
-```
+_(theme > accent > borders)_
+
+> Show accent color on focused window borders.
+> 
+> - [x] True
+> - [ ] False
 
 #### Accented Background Color
-##### (theme > accent > blend > background)
-###### Use accent color for the background color blend. Overrides the color chosen in the Colors section.
 
-```
-- True
-- False
-```
+_(theme > accent > blend > background)_
+
+> Use accent color for the background color blend. Overrides the color chosen in the Colors section.
+> 
+> - [ ] True
+> - [x] False
 
 #### Accented Foreground Color
-##### (theme > accent > blend > foreground)
-###### Use accent color for the foreground color blend. Overrides the color chosen in the Colors section.
 
-```
-- True
-- False
-```
+_(theme > accent > blend > foreground)_
+
+> Use accent color for the foreground color blend. Overrides the color chosen in the Colors section.
+> 
+> - [ ] True
+> - [x] False
 
 #### Background Blend Amount
-##### (theme > blend > amount > background)
-###### Select how much color is blended into the theme's background. This includes window backgrounds and acrylic effects. Lower values produce a better blend contrast, but higher values produce a truer color. You may choose the color from the Colors section.
 
-```
-- 0%
-- 25%
-- 50%
-- 75%
-- 100%
-```
+_(theme > blend > amount > background)_
+
+> Select how much color is blended into the theme's background. This includes window backgrounds and acrylic effects. Lower values produce a better blend contrast, but higher values produce a truer color. You may choose the color from the Colors section.
+>
+> - [x] 0%
+> - [ ] 25%
+> - [ ] 50%
+> - [ ] 75%
+> - [ ] 100%
 
 #### Foreground Blend Amount
-##### (theme > blend > amount > foreground)
-###### Select how much color is blended into the theme's foreground. This includes text, buttons, and other foreground elements. Lower values produce a better blend contrast, but higher values produce a truer color. You may choose the color from the Colors section.
 
-```
-- 0%
-- 25%
-- 50%
-- 75%
-- 100%
-```
+_(theme > blend > amount > foreground)_
+
+> Select how much color is blended into the theme's foreground. This includes text, buttons, and other foreground elements. Lower values produce a better blend contrast, but higher values produce a truer color. You may choose the color from the Colors section.
+>
+> - [x] 0%
+> - [ ] 25%
+> - [ ] 50%
+> - [ ] 75%
+> - [ ] 100%
 
 #### Color Blend Color Space
-##### (theme > blend > space)
-###### Select the color space used in blending.
 
-```
-- sRGB
-- LAB
-- okLAB
-```
+_(theme > blend > space)_
+
+> Select the color space used in blending.
+>
+> - [x] sRGB
+> - [ ] LAB
+> - [ ] okLAB
 
 ### General
 
 #### Avatar Shape
-##### (general > avatar)
-###### Select the avatar shape.
 
-```
-- Round
-- Square
-```
+_(general > avatar)_
+
+> Select the avatar shape.
+>
+> - [x] Round
+> - [ ] Square
 
 #### Show Tooltips
-##### (general > tooltips)
-###### Show tooltips and miniprofiles in the client.
 
-```
-- True
-- False
-```
+_(general > tooltips)_
+
+> Show tooltips and miniprofiles in the client.
+> 
+> - [x] True
+> - [ ] False
 
 #### Titlebar Size
-##### (general > titlebars)
-###### Choose the size of window titlebars. Optionally, only set the main Steam window titlebar as wide.
 
-```
-- Normal
-- Mixed
-- Wide
-```
+_(general > titlebars)_
+
+> Choose the size of window titlebars. Optionally, only set the main Steam window titlebar as wide.
+> 
+> - [x] Normal
+> - [ ] Mixed
+> - [ ] Wide
 
 #### Scrollbar Style
-##### (general > scrollbars)
-###### Select the style of scrollbar.
 
-```
-- None
-- Windows
-- Steam
-```
+_(general > scrollbars)_
+
+> Select the style of scrollbar.
+> 
+> - [x] None
+> - [ ] Windows
+> - [ ] Steam
 
 ### Navigation
 
 #### Show Account Avatar
-##### (navigation > accountAvatar)
-###### Show your avatar on the account button instead of an icon.
 
-```
-- True
-- False
-```
+_(navigation > accountAvatar)_
+
+> Show your avatar on the account button instead of an icon.
+> 
+> - [ ] True
+> - [x] False
 
 #### Show Announcements Button
-##### (navigation > announcements)
-###### Show the announcements button on the navbar.
 
-```
-- True
-- False
-```
+_(navigation > announcements)_
+
+> Show the announcements button on the navbar.
+> 
+> - [ ] True
+> - [x] False
 
 #### Show Add Game Button
-##### (navigation > addGame)
-###### Show the add game button on the navbar.
 
-```
-- True
-- False
-```
+_(navigation > addGame)_
+
+> Show the add game button on the navbar.
+> 
+> - [ ] True
+> - [x] False
 
 #### Show VR Button
-##### (navigation > vr)
-###### Show the VR button on the navbar.
 
-```
-- True
-- False
-```
+_(navigation > vr)_
+
+> Show the VR button on the navbar.
+> 
+> - [ ] True
+> - [x] False
 
 #### Show Big Picture Button
-##### (navigation > bigPicture)
-###### Show the Big Picture button on the navbar.
 
-```
-- True
-- False
-```
+_(navigation > bigPicture)_
+
+> Show the Big Picture button on the navbar.
+> 
+> - [ ] True
+> - [x] False
 
 #### Download Progress Width
-##### (navigation > downloadBar)
-###### Adjust the download progress width on the navbar.
 
-```
-- Narrow
-- Normal
-- Wide
-```
+_(navigation > downloadBar)_
+
+> Adjust the download progress width on the navbar.
+> 
+> - [ ] Narrow
+> - [x] Normal
+> - [ ] Wide
 
 #### Show URL Bar
-##### (navigation > urlBar)
-###### Show the URL bar in the main Steam window.
 
-```
-- True
-- False
-```
+_(navigation > urlBar)_
+
+> Show the URL bar in the main Steam window.
+> 
+> - [x] True
+> - [ ] False
 
 ### Library
 
 #### Content Mode
-##### (library > content)
-###### Select how content is displayed in the library. Presently only affects collections and showcases. WIP!
 
-```
-- Panel
-- Flat
-```
+_(library > content)_
+
+> Select how content is displayed in the library. Presently only affects collections and showcases. WIP!
+> 
+> - [x] Panel
+> - [ ] Flat
 
 #### Show Add Shelf Button
-##### (library > addShelf)
-###### Show the add shelf button on the library.
 
-```
-- True
-- False
-```
+_(library > addShelf)_
+
+> Show the add shelf button on the library.
+> 
+> - [x] True
+> - [ ] False
 
 #### Show What's New Section
-##### (library > whatsNew)
-###### Show the What's New section on the library.
 
-```
-- True
-- False
-```
+_(library > whatsNew)_
+
+> Show the What's New section on the library.
+> 
+> - [x] True
+> - [ ] False
 
 #### Mascot
-##### (library > mascot)
-###### Show a mascot in the library. From your main Steam folder, place a compatible image named `waifu` in the `~/steamui/mascots/` directory.
 
-```
-- True
-- False
-```
+_(library > mascot)_
+
+> Show a mascot in the library. From your main Steam folder, place a compatible image named `waifu` in the `~/steamui/mascots/` directory.
+> 
+> - [x] True
+> - [ ] False
 
 #### Mascot File Type
-##### (library > mascotType)
-###### Select the file type for your mascot.
 
-```
-- GIF
-- JPG
-- PNG
-```
+_(library > mascotType)_
+
+> Select the file type for your mascot.
+> 
+> - [ ] GIF
+> - [ ] JPG
+> - [x] PNG
