@@ -7,7 +7,7 @@ In Zehn, the Transparency Effects option enables the Acrylic effect on various s
 ## Installing the Required Plugin
 
 You need to be using the [Millennium patcher](https://steambrew.app/) for this to work.
-omium
+
 First, install the [DWMX plugin](https://steambrew.app/plugin?id=b4c58634419b) through Millennium's interface. This modifies Steam to use Windows' native compositor so we can have transparent windows.
 
 <img width="709" height="324" alt="image" src="https://github.com/user-attachments/assets/010cfcbd-a057-411e-9c32-a4649724db5c" />
