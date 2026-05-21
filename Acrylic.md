@@ -1,12 +1,10 @@
-### Introduction
+## Introduction
 
 In Zehn, the Transparency Effects option enables the Acrylic effect on various surfaces. Most of these surfaces are internally composited using backdrop blur. However, some surfaces can blur the content behind the window if you are willing to do a little additional setup!
 
 <img width="956" height="810" alt="image" src="https://github.com/user-attachments/assets/e755ee02-7682-47df-9a3a-f95f751a65e2" />
 
-----------
-
-### Installing the Required Plugin
+## Installing the Required Plugin
 
 You need to be using the [Millennium patcher](https://steambrew.app/) for this to work.
 omium
@@ -22,9 +20,7 @@ Now, as long as `Transparency Effects` is enabled in Zehn, you will have transpa
 
 DWMX is supposed also enable background blur, but as of writing it does not seem to work. However, I do have a workaround to give your Steam that blur!
 
-----------
-
-### Setting Up Background Blur
+## Setting Up Background Blur
 
 You will need the [Windhawk modding marketplace](https://windhawk.net/) to install a mod. I love this software and use many mods to customize the look of Windows 11, such as having square window corners and removing the forced grey border it puts atop certain processes.
 
