@@ -62,7 +62,8 @@ The default config. One important step you must do if using SFP is to set `enabl
 
 ### Theme
 
-#### Color Mode (theme > mode)
+#### Color Mode
+##### (theme > mode)
 
 ```
 Choose your color. Auto mode will select either light or dark mode based on your system settings.
@@ -72,7 +73,8 @@ Choose your color. Auto mode will select either light or dark mode based on your
 - Light
 ```
 
-#### Transparency Effects (theme > transparency)
+#### Transparency Effects
+##### (theme > transparency)
 
 ```
 Windows and surfaces appear translucent. Enables support for Reveal and Acrylic effects. Acrylic blurs behind supported windows when DWMX plugin is enabled.
@@ -81,7 +83,8 @@ Windows and surfaces appear translucent. Enables support for Reveal and Acrylic 
 - False
 ```
 
-#### Accent Color (theme > accent > borders)
+#### Accent Color
+##### (theme > accent > borders)
 
 ```
 Show accent color on focused window borders.
@@ -90,7 +93,8 @@ Show accent color on focused window borders.
 - False
 ```
 
-#### Accented Background Color (theme > accent > blend > background)
+#### Accented Background Color
+##### (theme > accent > blend > background)
 
 ```
 Use accent color for the background color blend. Overrides the color chosen in the Colors section.
@@ -99,7 +103,8 @@ Use accent color for the background color blend. Overrides the color chosen in t
 - False
 ```
 
-#### Accented Foreground Color (theme > accent > blend > foreground)
+#### Accented Foreground Color
+##### (theme > accent > blend > foreground)
 
 ```
 Use accent color for the foreground color blend. Overrides the color chosen in the Colors section.
@@ -108,7 +113,8 @@ Use accent color for the foreground color blend. Overrides the color chosen in t
 - False
 ```
 
-#### Background Blend Amount (theme > blend > amount > background)
+#### Background Blend Amount
+##### (theme > blend > amount > background)
 
 ```
 Select how much color is blended into the theme's background. This includes window backgrounds and acrylic effects. Lower values produce a better blend contrast, but higher values produce a truer color. You may choose the color from the Colors section.
@@ -120,7 +126,8 @@ Select how much color is blended into the theme's background. This includes wind
 - 100%
 ```
 
-#### Foreground Blend Amount (theme > blend > amount > foreground)
+#### Foreground Blend Amount
+##### (theme > blend > amount > foreground)
 
 ```
 Select how much color is blended into the theme's foreground. This includes text, buttons, and other foreground elements. Lower values produce a better blend contrast, but higher values produce a truer color. You may choose the color from the Colors section.
@@ -132,7 +139,8 @@ Select how much color is blended into the theme's foreground. This includes text
 - 100%
 ```
 
-#### Color Blend Color Space (theme > blend > space)
+#### Color Blend Color Space
+##### (theme > blend > space)
 
 ```
 Select the color space used in blending.
@@ -144,7 +152,8 @@ Select the color space used in blending.
 
 ### General
 
-#### Avatar Shape (general > avatar)
+#### Avatar Shape
+##### (general > avatar)
 
 ```
 Select the avatar shape.
@@ -153,7 +162,8 @@ Select the avatar shape.
 - Square
 ```
 
-#### Show Tooltips (general > tooltips)
+#### Show Tooltips
+##### (general > tooltips)
 
 ```
 Show tooltips and miniprofiles in the client.
@@ -162,7 +172,8 @@ Show tooltips and miniprofiles in the client.
 - False
 ```
 
-#### Titlebar Size (general > titlebars)
+#### Titlebar Size
+##### (general > titlebars)
 
 ```
 Choose the size of window titlebars. Optionally, only set the main Steam window titlebar as wide.
@@ -172,7 +183,8 @@ Choose the size of window titlebars. Optionally, only set the main Steam window 
 - Wide
 ```
 
-#### Scrollbar Style (general > scrollbars)
+#### Scrollbar Style
+##### (general > scrollbars)
 
 ```
 Select the style of scrollbar.
@@ -184,7 +196,8 @@ Select the style of scrollbar.
 
 ### Navigation
 
-#### Show Account Avatar (navigation > accountAvatar)
+#### Show Account Avatar
+##### (navigation > accountAvatar)
 
 ```
 Show your avatar on the account button instead of an icon.
@@ -193,7 +206,8 @@ Show your avatar on the account button instead of an icon.
 - False
 ```
 
-#### Show Announcements Button (navigation > announcements)
+#### Show Announcements Button
+##### (navigation > announcements)
 
 ```
 Show the announcements button on the navbar.
@@ -202,7 +216,8 @@ Show the announcements button on the navbar.
 - False
 ```
 
-#### Show Add Game Button (navigation > addGame)
+#### Show Add Game Button
+##### (navigation > addGame)
 
 ```
 Show the add game button on the navbar.
@@ -211,7 +226,8 @@ Show the add game button on the navbar.
 - False
 ```
 
-#### Show VR Button (navigation > vr)
+#### Show VR Button
+##### (navigation > vr)
 
 ```
 Show the VR button on the navbar.
@@ -220,7 +236,8 @@ Show the VR button on the navbar.
 - False
 ```
 
-#### Show Big Picture Button (navigation > bigPicture)
+#### Show Big Picture Button
+##### (navigation > bigPicture)
 
 ```
 Show the Big Picture button on the navbar.
@@ -229,7 +246,8 @@ Show the Big Picture button on the navbar.
 - False
 ```
 
-#### Download Progress Width (navigation > downloadBar)
+#### Download Progress Width
+##### (navigation > downloadBar)
 
 ```
 Adjust the download progress width on the navbar.
@@ -239,7 +257,8 @@ Adjust the download progress width on the navbar.
 - Wide
 ```
 
-#### Show URL Bar (navigation > urlBar)
+#### Show URL Bar
+##### (navigation > urlBar)
 
 ```
 Show the URL bar in the main Steam window.
@@ -250,7 +269,8 @@ Show the URL bar in the main Steam window.
 
 ### Library
 
-#### Content Mode (library > content)
+#### Content Mode
+##### (library > content)
 
 ```
 Select how content is displayed in the library. Presently only affects collections and showcases. WIP!
@@ -259,7 +279,8 @@ Select how content is displayed in the library. Presently only affects collectio
 - Flat
 ```
 
-#### Show Add Shelf Button (library > addShelf)
+#### Show Add Shelf Button
+##### (library > addShelf)
 
 ```
 Show the add shelf button on the library.
@@ -268,7 +289,8 @@ Show the add shelf button on the library.
 - False
 ```
 
-#### Show What's New Section (library > whatsNew)
+#### Show What's New Section
+##### (library > whatsNew)
 
 ```
 Show the What's New section on the library.
@@ -277,7 +299,8 @@ Show the What's New section on the library.
 - False
 ```
 
-#### Mascot (library > mascot)
+#### Mascot
+##### (library > mascot)
 
 ```
 Show a mascot in the library. From your main Steam folder, place a compatible image named `waifu` in the `~/steamui/mascots/` directory.
@@ -286,7 +309,8 @@ Show a mascot in the library. From your main Steam folder, place a compatible im
 - False
 ```
 
-#### Mascot File Type (library > mascotType)
+#### Mascot File Type
+##### (library > mascotType)
 
 ```
 Select the file type for your mascot.
