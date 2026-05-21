@@ -134,7 +134,7 @@ Select how much color is blended into the theme's foreground. This includes text
 
 #### Color Blend Color Space (theme > blend > space)
 
-````
+```
 Select the color space used in blending.
 
 - sRGB
