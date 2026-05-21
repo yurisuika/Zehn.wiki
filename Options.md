@@ -65,6 +65,8 @@ Unfortunately, we cannot add comments to JSON, so the best we can get is this wi
 > [!IMPORTANT]
 > Please note that these values must be lowercase in your JSON! Boolean options do not use quotations.
 
+## All Options
+
 ### Theme
 
 #### Color Mode
