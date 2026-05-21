@@ -60,6 +60,11 @@ The default config. One important step you must do if using SFP is to set `enabl
 }
 ```
 
+Unfortunately, we cannot add comments to JSON, so the best we can get is this wiki.
+
+> [!IMPORTANT]
+> Please note that these values must be lowercase in your JSON! Boolean options do not use quotations.
+
 ### Theme
 
 #### Color Mode
