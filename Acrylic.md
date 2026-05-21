@@ -22,9 +22,9 @@ DWMX is supposed also enable background blur, but as of writing it does not seem
 
 ## Setting Up Background Blur
 
-You will need the [Windhawk modding marketplace](https://windhawk.net/) to install a mod. I love this software and use many mods to customize the look of Windows 11, such as having square window corners and removing the forced grey border it puts atop certain processes.
+You can probably find other software floating around that can do this, but I have found using [Windhawk](https://windhawk.net/) to be an absolutely pleasure. I love this software and use many mods to customize the look of Windows 11, such as having square window corners and removing the forced grey border it puts atop certain processes. I had to move from Window 10 to 11 myself after my update-blocked setup would just bluescreen all day, so I use Windhawk and other programs to bring back some Windows 10 styling. It is a decent compromise.
 
-First, you need to enable the `steamwebhelper.exe` process in Windhawk. This is in a default exclusion list because it has to do with games, so they took preventative measures to create a blacklist, and so this got thrown in there. You will have to head to Settings, expand Advanced Settings, and click on More Advanced Settings. Add it to the inclusion list, then save and restart.
+First, you need to enable the `steamwebhelper.exe` process in Windhawk. Steam is in a default exclusion list, as they took preventative measures to stop it from running on games. You will have to head to Settings, expand Advanced Settings, and click on More Advanced Settings. Add it to the inclusion list, then save and restart.
 
 <img width="886" height="614" alt="image" src="https://github.com/user-attachments/assets/2edf5459-4b83-4165-9495-b69828be4a37" />
 
