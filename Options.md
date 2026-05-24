@@ -1,304 +1,340 @@
-## Introduction
+# Introduction
 
-Zehn offers a lot of settings to match Windows 10 options and offer some personalization of your Steam as well.
+Zehn offers a wide variety of settings to both match Windows 10 options and offer some personalization of your Steam as well.
 
-## Millennium
+## Keeping It Consistent
 
-If you are using Millennium, you can configure Zehn via the integrated Library Manager. If you wish to override certain variables, use Quick CSS.
+Zehn's options are organized into categories and sections. This organization is reflected in both SFP and Millennium's configs. How you may configure Zehn depends on which patcher you are using, but both ways offer the same options.
 
-## SFP
+> [!NOTE]
+> #### Millennium
+> Configure Zehn via the integrated Library Manager.
+>
+> #### SFP
+> Edit `~/options.json`. This config is ignored when using Millennium.
 
-If you are using SFP, you can configure Zehn by editing the `~/config/options.json`. The rest of this guide is specifically to help you know what the options are when using SFP.
+## The Structure of Zehn's Options
 
-You may use `~/custom.css` to override any variables from `~/css/variables.css`. Some special colors that are editable via GUI in Millennium may be found in `~/config/colors.css` to edit.
+There are three types of values that Zehn's config supports:
 
-The default config. One important step you must do if using SFP is to set `enable` to `true`! Otherwise, this config will be ignored. Be sure to have this set to `false` if you are using Millennium, otherwise you will have everything patched twice!
+#### Booleans
+
+This is your basic `true` or `false`. Do not use quotations.
+
+> [!IMPORTANT]
+> These values are mapped to `on` and `off` respectively to match their patch filenames.
+
+#### Enum Strings
+
+These values directly reference the filenames of their patches. See the available choices further down.
+
+#### Unit Strings
+
+Strings that are detected to end in units (px, %, etc.) are handled differently. Instead of a specific patch being applied, these are turned into variables that are combined into a singular patch `:root` block.
+
+This allows you to set whatever value you want, as long as it is compatible with how the variable is applied.
+
+### How It Works
+
+Zehn makes great use of variables, and all config options in Zehn set variables instead of directly defining styles. These option variables are then applied against a fallback value under the primary variables in `~/css/variables.css` that are used throughout the skin.
+
+#### In The Config
+
+For example, say we have a simple config:
 
 ```JSON
 {
-  "enable": false,
-  "theme": {
-    "mode": "auto",
-    "transparency": true,
-    "accent": {
-      "borders": true,
-      "blend": {
-        "background": false,
-        "foreground": false
-      }
+  "show example": true,
+  "example style": "fancy",
+  "example size": "400px"
+}
+```
+
+#### In The Patches
+
+A patch at `~/option/show example/on.css` would be loaded and injected to the document head. If it were to be used to change the `display` property of something, it may look like this:
+
+```CSS
+:root {
+  --option-show-example: flex;
+}
+```
+
+As well, a patch at `~/option/example style/fancy.css` would be loaded. It could be just as simple, or perhaps contain multiple variables:
+
+```CSS
+:root {
+  --option-example-style-border-size: 1px;
+  --option-example-style-border-color: red;
+  --option-example-style-background-color: #0A0A0A;
+}
+```
+
+As well, it would generate a `:root` block like this applied to the document head:
+
+```CSS
+:root {
+  --option-example-size: 400px;
+}
+```
+
+> [!WARNING]
+> There are no safeguards to ensure that these patch files actually exist or that your variables will work as defined, so please mind that your config is correct, or else Zehn will use the fallback values.
+
+#### In The End
+
+To ensure that all variables actually exist, these option variables are not used directly. Instead, they are applied to `zehn` variables with fallback values. So, the example config would be used in `~/css/variables.css` like so:
+
+```CSS
+:root {
+  --zehn-show-example: var(--option-show-example, none);
+  --zehn-example-style-border-size: var(--option-example-style-border-size, 1px);
+  --zehn-example-style-border-color: var(--option-example-style-border-color, blue);
+  --zehn-example-style-background-color: var(--option-example-style-background-color, rgb(50, 50, 50));
+  --zehn-example-size: var(--option-example-size, 400px);
+}
+```
+
+The fallback values are whatever the default config options are set to have. These final variables are either used directly in the skin or are used within other variables, as Zehn strives for consistency. This may be to use the same color with a different opacity, to be referenced in variables used in very specific cases (such as the padding of panels found in the downloads page), or many other ways.
+
+### The Config
+
+Now that we've explained how the config works, here is the actual default config for Zehn.
+
+```JSON
+{
+  "personalization": {
+    "appearance": {
+      "avatar shape": "round",
+      "scrollbar style": "hidden"
     },
-    "blend": {
-      "amount": {
-        "background": "0%",
-        "foreground": "0%"
-      },
-      "space": "srgb"
+    "colors": {
+      "color mode": "auto",
+      "transparency effects": true,
+      "show accent color on window borders": true
+    },
+    "themes": {
+      "background saturation": "none",
+      "foreground saturation": "none",
+      "color space": "srgb"
     }
   },
-  "general": {
-    "avatar": "round",
-    "tooltips": true,
-    "titlebars": "normal",
-    "scrollbars": "none"
+  "scale and layout": {
+    "general": {
+      "show tooltips": true
+    },
+    "navigation": {
+      "titlebar size": "normal",
+      "navbar size": "normal",
+      "download progress size": "normal",
+      "show account avatar": true,
+      "show url bar": true
+    },
+    "library": {
+      "content mode": "panel",
+      "show add shelf": true,
+      "show whats new": true
+    }
   },
-  "navigation": {
-    "accountAvatar": false,
-    "announcements": false,
-    "addGame": false,
-    "vr": false,
-    "bigPicture": false,
-    "downloadBar": "normal",
-    "urlBar": true
-  },
-  "library": {
-    "content": "panel",
-    "addShelf": true,
-    "whatsNew": true,
-    "mascot": true,
-    "mascotType": "png"
+  "features": {
+    "mascot": {
+      "show mascot": true,
+      "mascot extension": "png"
+    }
   }
 }
 ```
 
-Unfortunately, we cannot add comments to JSON, so the best we can get is this wiki.
+> [!NOTE]
+> Please note that JSON keys and values are in lowercase.
+
+## Picking Colors
+
+Several colors are available to modify directly through Millennium's Library Manager. These are referenced in `~/css/variables.css` as usual.
+
+These colors include the user status colors and the colors used for background and foreground color blending.
 
 > [!IMPORTANT]
-> Please note that these values must be lowercase in your JSON! Boolean options do not use quotations.
+> SFP users may find these in `~/config/colors.css` to edit. Overriding them in `~/custom.css` may be preferential.
 
-## All Options
+Millennium also offers the ability to override the system accent colors in its main settings.
 
-### Theme
+## Custom CSS
+
+You can further modify Zehn to your own liking with your own CSS.
+
+All global variables in Zehn are stored in `~/css/variables.css`. Every patch Zehn uses includes this file, so you may always use these variables when making your own CSS.
+
+> [!NOTE]
+> #### Millennium
+> Use Millennium's Quick CSS feature!
+>
+> #### SFP
+> Add your own CSS in `~/custom.css`.
+
+# All Options
+
+Here are all options available in Zehn.
+
+## Personalization
+
+### Appearance
+
+#### Avatar Shape
+> Select the avatar shape.
+>
+> - [x] Round
+> - [ ] Square
+
+#### Scrollbar Style
+> Select the style of scrollbar.
+>
+> - [x] None
+> - [ ] Windows
+> - [ ] Steam
+
+### Colors
 
 #### Color Mode
-
-_(theme > mode)_
-
-> Choose your color. Auto mode will select either light or dark mode based on your system settings.
-> 
+> Choose your color.
+>
+> Auto mode will select either light or dark mode based on your system settings.
+>
 > - [x] Auto
 > - [ ] Dark
 > - [ ] Light
 
 #### Transparency Effects
-_(theme > transparency)_
-
-
-> Windows and surfaces appear translucent. Enables support for Reveal and Acrylic effects. Acrylic blurs behind supported windows when DWMX plugin is enabled.
-> 
-> - [x] True
-> - [ ] False
-
-#### Accent Color
-
-_(theme > accent > borders)_
-
-> Show accent color on focused window borders.
-> 
-> - [x] True
-> - [ ] False
-
-#### Accented Background Color
-
-_(theme > accent > blend > background)_
-
-> Use accent color for the background color blend. Overrides the color chosen in the Colors section.
-> 
-> - [ ] True
-> - [x] False
-
-#### Accented Foreground Color
-
-_(theme > accent > blend > foreground)_
-
-> Use accent color for the foreground color blend. Overrides the color chosen in the Colors section.
-> 
-> - [ ] True
-> - [x] False
-
-#### Background Blend Amount
-
-_(theme > blend > amount > background)_
-
-> Select how much color is blended into the theme's background. This includes window backgrounds and acrylic effects. Lower values produce a better blend contrast, but higher values produce a truer color. You may choose the color from the Colors section.
+> Windows and surfaces appear translucent.
 >
-> - [x] 0%
-> - [ ] 25%
-> - [ ] 50%
-> - [ ] 75%
-> - [ ] 100%
-
-#### Foreground Blend Amount
-
-_(theme > blend > amount > foreground)_
-
-> Select how much color is blended into the theme's foreground. This includes text, buttons, and other foreground elements. Lower values produce a better blend contrast, but higher values produce a truer color. You may choose the color from the Colors section.
+> Enables support for Reveal and Acrylic effects.
 >
-> - [x] 0%
-> - [ ] 25%
-> - [ ] 50%
-> - [ ] 75%
-> - [ ] 100%
+> Acrylic blurs behind supported windows when DWMX plugin is enabled.
+>
+> - [x] On
+> - [ ] Off
 
-#### Color Blend Color Space
+#### Show Accent Color on Window Borders
+> Show accent color on window borders when focused.
+>
+> - [x] On
+> - [ ] Off
 
-_(theme > blend > space)_
+### Themes
 
+#### Background Saturation
+> Select how much color is blended into the theme's background. This includes window backgrounds and acrylic effects.
+>
+> Lower values produce a better blend contrast, but higher values produce a truer color.
+>
+> You may choose the color from the Colors section.
+>
+> - [x] None
+> - [ ] Light
+> - [ ] Medium
+> - [ ] Heavy
+> - [ ] Full
+
+#### Foreground Saturation
+> Select how much color is blended into the theme's foreground. This includes text, buttons, and other foreground elements.
+>
+> Lower values produce a better blend contrast, but higher values produce a truer color.
+>
+> You may choose the color from the Colors section.
+>
+> - [x] None
+> - [ ] Light
+> - [ ] Medium
+> - [ ] Heavy
+> - [ ] Full
+
+#### Color Space
 > Select the color space used in blending.
 >
 > - [x] sRGB
 > - [ ] LAB
 > - [ ] okLAB
 
+## Scale and Layout
+
 ### General
 
-#### Avatar Shape
-
-_(general > avatar)_
-
-> Select the avatar shape.
->
-> - [x] Round
-> - [ ] Square
-
 #### Show Tooltips
-
-_(general > tooltips)_
-
 > Show tooltips and miniprofiles in the client.
-> 
-> - [x] True
-> - [ ] False
-
-#### Titlebar Size
-
-_(general > titlebars)_
-
-> Choose the size of window titlebars. Optionally, only set the main Steam window titlebar as wide.
-> 
-> - [x] Normal
-> - [ ] Mixed
-> - [ ] Wide
-
-#### Scrollbar Style
-
-_(general > scrollbars)_
-
-> Select the style of scrollbar.
-> 
-> - [x] None
-> - [ ] Windows
-> - [ ] Steam
+>
+> - [x] On
+> - [ ] Off
 
 ### Navigation
 
-#### Show Account Avatar
+#### Titlebar Size
+> Choose the size of window titlebars.
+>
+> - [x] Normal
+> - [ ] Thick
 
-_(navigation > accountAvatar)_
+#### Navbar Size
+> Choose the size of the navbar (the titlebar of the library window).
+>
+> - [x] Normal
+> - [ ] Thick
 
-> Show your avatar on the account button instead of an icon.
-> 
-> - [ ] True
-> - [x] False
-
-#### Show Announcements Button
-
-_(navigation > announcements)_
-
-> Show the announcements button on the navbar.
-> 
-> - [ ] True
-> - [x] False
-
-#### Show Add Game Button
-
-_(navigation > addGame)_
-
-> Show the add game button on the navbar.
-> 
-> - [ ] True
-> - [x] False
-
-#### Show VR Button
-
-_(navigation > vr)_
-
-> Show the VR button on the navbar.
-> 
-> - [ ] True
-> - [x] False
-
-#### Show Big Picture Button
-
-_(navigation > bigPicture)_
-
-> Show the Big Picture button on the navbar.
-> 
-> - [ ] True
-> - [x] False
-
-#### Download Progress Width
-
-_(navigation > downloadBar)_
-
-> Adjust the download progress width on the navbar.
-> 
+#### Download Progress Size
+> Choose the size of the download progress displayed on the navbar.
+>
 > - [ ] Narrow
 > - [x] Normal
 > - [ ] Wide
 
+#### Show Account Avatar
+> Show your avatar on the account button instead of an icon.
+>
+> - [ ] On
+> - [x] Off
+
 #### Show URL Bar
-
-_(navigation > urlBar)_
-
-> Show the URL bar in the main Steam window.
-> 
-> - [x] True
-> - [ ] False
+> Show the URL bar on internal browser tab pages.
+>
+> - [x] On
+> - [ ] Off
 
 ### Library
 
 #### Content Mode
-
-_(library > content)_
-
-> Select how content is displayed in the library. Presently only affects collections and showcases. WIP!
-> 
+> Select how content is displayed in the library.
+>
+> Presently only affects collections and showcases. WIP!
+>
 > - [x] Panel
 > - [ ] Flat
 
-#### Show Add Shelf Button
+#### Show Add Shelf
+> Show the Add Shelf panel.
+>
+> - [x] On
+> - [ ] Off
 
-_(library > addShelf)_
+#### Show What's New
+> Show the What's New panel.
+>
+> - [x] On
+> - [ ] Off
 
-> Show the add shelf button on the library.
-> 
-> - [x] True
-> - [ ] False
+## Features
 
-#### Show What's New Section
+### Mascot
 
-_(library > whatsNew)_
+#### Display Mascot
+> Display a mascot on the library.
+>
+> Place a compatible image named `waifu` in the `~/steamui/mascots/` directory of your Steam folder.
+>
+> - [x] On
+> - [ ] Off
 
-> Show the What's New section on the library.
-> 
-> - [x] True
-> - [ ] False
-
-#### Mascot
-
-_(library > mascot)_
-
-> Show a mascot in the library. From your main Steam folder, place a compatible image named `waifu` in the `~/steamui/mascots/` directory.
-> 
-> - [x] True
-> - [ ] False
-
-#### Mascot File Type
-
-_(library > mascotType)_
-
-> Select the file type for your mascot.
-> 
+#### Mascot Extension
+> Select the file type used as the extension for your mascot `waifu` image.
+>
 > - [ ] GIF
 > - [ ] JPG
 > - [x] PNG
