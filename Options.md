@@ -323,7 +323,7 @@ Here are all options available in Zehn.
 
 ## Features
 
-### Mascot
+### Waifu
 
 #### Display Waifu
 > Display your waifu on the library.
