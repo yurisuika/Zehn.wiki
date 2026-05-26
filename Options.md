@@ -137,9 +137,10 @@ Now that we've explained how the config works, here is the actual default config
     }
   },
   "features": {
-    "mascot": {
-      "show mascot": true,
-      "mascot extension": "png"
+    "waifu": {
+      "display waifu": true,
+      "waifu position": "bottom right",
+      "waifu presence": "fade"
     }
   }
 }
@@ -324,17 +325,28 @@ Here are all options available in Zehn.
 
 ### Mascot
 
-#### Display Mascot
-> Display a mascot on the library.
+#### Display Waifu
+> Display your waifu on the library.
 >
-> Place a compatible image named `waifu` in the `~/steamui/mascots/` directory of your Steam folder.
+>List your waifus directly in `waifus.json` in the skin folder or in the `/zehn/waifus.json` in the Steam loopback directory.
 >
 > - [x] On
 > - [ ] Off
 
-#### Mascot Extension
-> Select the file type used as the extension for your mascot `waifu` image.
+#### Waifu Position
+> Select where your waifu is placed.
 >
-> - [ ] GIF
-> - [ ] JPG
-> - [x] PNG
+> - [ ] Top
+> - [ ] Bottom
+> - [ ] Left
+> - [ ] Right
+> - [ ] Top Left
+> - [ ] Top Right
+> - [ ] Bottom Left
+> - [x] Bottom Right
+
+#### Waifu Presence
+> Select what your waifu does when you leave or come back to Steam.
+>
+> - [ ] Stay
+> - [x] Fade
