@@ -328,7 +328,7 @@ Here are all options available in Zehn.
 #### Display Waifu
 > Display your waifu on the library.
 >
->List your waifus directly in `waifus.json` in the skin folder or in the `/zehn/waifus.json` in the Steam loopback directory.
+>List your waifus directly in `waifus.json` in the skin folder or in the `/waifus/waifus.json` in the Steam loopback directory.
 >
 > - [x] On
 > - [ ] Off
