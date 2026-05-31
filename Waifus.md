@@ -35,6 +35,9 @@ The JSON contains a simple array. Every entry is a waifu waiting for you.
 
 In the default examples, both point to the same location at `C:\Program Files (x86)\Steam\steamui\waifus\lain.png` (depending on your installation).
 
+>[!IMPORTANT]
+>Please note that if you are using Millennium 3.x you cannot use a relative directory, as in this version themes are hosted outside of the Steam loopback host.
+
 <img width="847" height="403" alt="image" src="https://github.com/user-attachments/assets/57ff4146-b5a7-48b2-96f5-ccd93ac9461c" />
 
 Of course, you are not limited to using images hosted within the Steam loopback directory. You can use anything hosted on the web or on your home network, as long as it is being served somehow.
