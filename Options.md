@@ -114,8 +114,8 @@ Now that we've explained how the config works, here is the actual default config
       "show accent color on window borders": true
     },
     "themes": {
-      "background saturation": "0%",
-      "foreground saturation": "0%",
+      "background color mix": "0%",
+      "foreground color mix": "0%",
       "color space": "srgb"
     }
   },
@@ -126,7 +126,7 @@ Now that we've explained how the config works, here is the actual default config
     "navigation": {
       "titlebar size": "normal",
       "navbar size": "normal",
-      "download progress size": "250px",
+      "download progress preview": "250px",
       "show account avatar": true,
       "show url bar": true
     },
@@ -221,17 +221,15 @@ Here are all options available in Zehn.
 
 ### Themes
 
-#### Background Saturation
-> Select how much color is blended into the theme's background.
+#### Background Color Mix
+> Adjust how much color is blended into the background.
 >
-> > Min: 0%  
-> > Max: 100%
+> [min: 0%] <- - -> [max: 100%]
 
-#### Foreground Saturation
-> Select how much color is blended into the theme's foreground.
+#### Foreground Color Mix
+> Adjust how much color is blended into the foreground.
 >
-> > Min: 0%  
-> > Max: 100%
+> [min: 0%] <- - -> [max: 100%]
 
 #### Color Space
 > Select the color space used in blending.
@@ -264,11 +262,10 @@ Here are all options available in Zehn.
 > - [x] Normal
 > - [ ] Thick
 
-#### Download Progress Size
-> Choose the size of the download progress displayed on the navbar.
-> 
-> > Min: 200px  
-> > Max: 500px
+#### Download Preview Width
+> Adjust the width of the download preview.
+>
+> [min: 200px] <- - -> [max: 500px]
 
 #### Show Account Avatar
 > Show your avatar on the account button instead of an icon.
