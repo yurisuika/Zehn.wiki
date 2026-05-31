@@ -114,8 +114,8 @@ Now that we've explained how the config works, here is the actual default config
       "show accent color on window borders": true
     },
     "themes": {
-      "background saturation": "none",
-      "foreground saturation": "none",
+      "background saturation": "0%",
+      "foreground saturation": "0%",
       "color space": "srgb"
     }
   },
@@ -126,7 +126,7 @@ Now that we've explained how the config works, here is the actual default config
     "navigation": {
       "titlebar size": "normal",
       "navbar size": "normal",
-      "download progress size": "normal",
+      "download progress size": "250px",
       "show account avatar": true,
       "show url bar": true
     },
