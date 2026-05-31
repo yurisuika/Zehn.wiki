@@ -206,11 +206,9 @@ Here are all options available in Zehn.
 > - [ ] Light
 
 #### Transparency Effects
-> Windows and surfaces appear translucent.
+> Windows and surfaces appear translucent. Enables support for Reveal and Acrylic effects.
 >
-> Enables support for Reveal and Acrylic effects.
->
-> Acrylic blurs behind supported windows when DWMX plugin is enabled.
+> Allows behind-window blur when used with DWMX plugin.
 >
 > - [x] On
 > - [ ] Off
@@ -224,30 +222,16 @@ Here are all options available in Zehn.
 ### Themes
 
 #### Background Saturation
-> Select how much color is blended into the theme's background. This includes window backgrounds and acrylic effects.
+> Select how much color is blended into the theme's background.
 >
-> Lower values produce a better blend contrast, but higher values produce a truer color.
->
-> You may choose the color from the Colors section.
->
-> - [x] None
-> - [ ] Light
-> - [ ] Medium
-> - [ ] Heavy
-> - [ ] Full
+> > Min: 0%  
+> > Max: 100%
 
 #### Foreground Saturation
-> Select how much color is blended into the theme's foreground. This includes text, buttons, and other foreground elements.
+> Select how much color is blended into the theme's foreground.
 >
-> Lower values produce a better blend contrast, but higher values produce a truer color.
->
-> You may choose the color from the Colors section.
->
-> - [x] None
-> - [ ] Light
-> - [ ] Medium
-> - [ ] Heavy
-> - [ ] Full
+> > Min: 0%  
+> > Max: 100%
 
 #### Color Space
 > Select the color space used in blending.
@@ -282,10 +266,9 @@ Here are all options available in Zehn.
 
 #### Download Progress Size
 > Choose the size of the download progress displayed on the navbar.
->
-> - [ ] Narrow
-> - [x] Normal
-> - [ ] Wide
+> 
+> > Min: 200px  
+> > Max: 500px
 
 #### Show Account Avatar
 > Show your avatar on the account button instead of an icon.
