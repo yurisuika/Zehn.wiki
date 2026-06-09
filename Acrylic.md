@@ -44,11 +44,13 @@ Search for the Translucent Windows mod and install it.
 
 Make sure the mod is enabled. Go to its Settings page and adjust the following...
 
-Disabled all options under `Rendering Customization`. This includes `Windows Theme Custom Rendering`, `New System Colors`, and `Windows Theme Accent Colorizer`.
+Disable all options under `Rendering Customization`. This includes `Windows Theme Custom Rendering`, `New System Colors`, and `Windows Theme Accent Colorizer`. Disabling the second one is important to prevent it from breaking Win32 app backgrounds, even if they are not included/are excluded. Don't ask me why!
 
 Select `Blur (AccentBlurBehind)` in the dropdown. Set the color blend to `00000000` (transparent). The other effects do not seem to work with Steam, but we apply our own Acrylic noise and color in Zehn, so we just need the blur to composite behind the window.
 
-Also, disable `Flyout Effects` and `Immersive Darkmode Titlebar`.
+Also, disable `Flyout Effects` and `Immersive Darkmode Titlebar`, as these are not necessary.
+
+Ensure `Extend Effects Into Entire Window` is enabled.
 
 <img width="886" height="492" alt="image" src="https://github.com/user-attachments/assets/0c7bf94d-84d1-4fcb-b5a4-a4b36831e0da" />
 
