@@ -44,32 +44,32 @@ Search for the Translucent Windows mod and install it.
 
 Make sure the mod is enabled. Go to its Settings page and adjust the following...
 
+Disabled all options under `Rendering Customization`. This includes `Windows Theme Custom Rendering`, `New System Colors`, and `Windows Theme Accent Colorizer`.
+
 Select `Blur (AccentBlurBehind)` in the dropdown. Set the color blend to `00000000` (transparent). The other effects do not seem to work with Steam, but we apply our own Acrylic noise and color in Zehn, so we just need the blur to composite behind the window.
+
+Also, disable `Flyout Effects` and `Immersive Darkmode Titlebar`.
 
 <img width="886" height="492" alt="image" src="https://github.com/user-attachments/assets/0c7bf94d-84d1-4fcb-b5a4-a4b36831e0da" />
 
 #### Take It A Step Further...
 
-If you are on Windows 11, scroll further down. Enable the `Border Color` option, and set both color states to `0`. This gets rid of the forced border that Windows 11 applies over certain applications. Now we can see Zehn's actual borders!
+If you are on Windows 11, you can get back some Windows 10 styling.
+
+Set `Window Corner Type` to `Not Rounded` for square corners. Scroll further down.
+
+Enable the `Border Color` option and set both color states to `0`. This gets rid of the forced border that Windows 11 applies over certain applications. Now we can see Zehn's actual borders!
+
+You can fork this mod to apply the corners and borders changes to other processes without altering the background. There are also other mods that deal exclusively with corners and borders too, so check 'em out!
 
 That is quite the improvement. Scroll up to the top and save!
-
-<img width="886" height="924" alt="image" src="https://github.com/user-attachments/assets/48295aeb-7332-4d7e-a51f-1d717612914a" />
 
 ### Enabling Support for Steam
 
 Now, switch to the Advanced tab.
 
-Add `steamwebhelper.exe` to the inclusion list. Enable `Ignore Mod Inclusion/Exclusion Lists`. If you find this seems to still affect other windows, you can add stuff such as `dwm.exe` and `explorer.exe` to the exclusion list. In my experience, this seems to be necessary if you have added them to the global inclusion list that you modified earlier.
+Add `steamwebhelper.exe` to the inclusion list. Enable `Ignore Mod Inclusion/Exclusion Lists`.
 
 And that should be all!
 
 <img width="886" height="796" alt="image" src="https://github.com/user-attachments/assets/3019618a-9b81-4cec-8790-6a9b3a873202" />
-
-## For Further Improvements...
-
-If you hate Windows 11 forced borders, you can make a fork of this mod to customize other processes. There are other mods that deal with borders as well.
-
-Also, if you hate rounded corners on Windows 11, you can use the `Disable rounded corners in Windows 11` mod. Add `dwm.exe` to its inclusion list.
-
-<img width="520" height="224" alt="image" src="https://github.com/user-attachments/assets/eceb48b5-77eb-4338-9b50-7c65957f1bea" />
