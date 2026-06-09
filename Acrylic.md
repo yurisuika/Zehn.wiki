@@ -48,11 +48,13 @@ Select `Blur (AccentBlurBehind)` in the dropdown. Set the color blend to `000000
 
 <img width="886" height="492" alt="image" src="https://github.com/user-attachments/assets/0c7bf94d-84d1-4fcb-b5a4-a4b36831e0da" />
 
+#### Take It A Step Further...
+
 If you are on Windows 11, scroll further down. Enable the `Border Color` option, and set both color states to `0`. This gets rid of the forced border that Windows 11 applies over certain applications. Now we can see Zehn's actual borders!
 
-<img width="886" height="924" alt="image" src="https://github.com/user-attachments/assets/48295aeb-7332-4d7e-a51f-1d717612914a" />
-
 That is quite the improvement. Scroll up to the top and save!
+
+<img width="886" height="924" alt="image" src="https://github.com/user-attachments/assets/48295aeb-7332-4d7e-a51f-1d717612914a" />
 
 ### Enabling Support for Steam
 
@@ -60,9 +62,9 @@ Now, switch to the Advanced tab.
 
 Add `steamwebhelper.exe` to the inclusion list. Enable `Ignore Mod Inclusion/Exclusion Lists`. If you find this seems to still affect other windows, you can add stuff such as `dwm.exe` and `explorer.exe` to the exclusion list. In my experience, this seems to be necessary if you have added them to the global inclusion list that you modified earlier.
 
-<img width="886" height="796" alt="image" src="https://github.com/user-attachments/assets/3019618a-9b81-4cec-8790-6a9b3a873202" />
-
 And that should be all!
+
+<img width="886" height="796" alt="image" src="https://github.com/user-attachments/assets/3019618a-9b81-4cec-8790-6a9b3a873202" />
 
 ## For Further Improvements...
 
