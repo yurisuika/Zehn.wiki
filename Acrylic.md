@@ -48,13 +48,11 @@ Select `Blur (AccentBlurBehind)` in the dropdown. Set the color blend to `000000
 
 <img width="886" height="492" alt="image" src="https://github.com/user-attachments/assets/0c7bf94d-84d1-4fcb-b5a4-a4b36831e0da" />
 
-If you are on Windows 11, scroll further down. Enabled the `Border Color` option, and set both color states to `0`. This gets rid of the forced border that Windows 11 applies over certain applications. This may just be that these applications are not overriding this on their own, but we can make it happen.
+If you are on Windows 11, scroll further down. Enable the `Border Color` option, and set both color states to `0`. This gets rid of the forced border that Windows 11 applies over certain applications. Now we can see Zehn's actual borders!
 
 <img width="886" height="924" alt="image" src="https://github.com/user-attachments/assets/48295aeb-7332-4d7e-a51f-1d717612914a" />
 
-Now we can see Zehn's actual borders!
-
-Scroll up to the top and save!
+That is quite the improvement. Scroll up to the top and save!
 
 ### Enabling Support for Steam
 
