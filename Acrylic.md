@@ -2,7 +2,7 @@
 
 In Zehn, the Transparency Effects option enables the Acrylic effect on various surfaces. Most of these surfaces are internally composited using backdrop blur. However, some surfaces can blur the content behind the window if you are willing to do a little additional setup!
 
-<img width="956" height="810" alt="image" src="https://github.com/user-attachments/assets/e755ee02-7682-47df-9a3a-f95f751a65e2" />
+<img alt="image" src="https://github.com/user-attachments/assets/927075a2-cef9-407b-a54c-b4d122021212" />
 
 # Improving Steam's Compositor
 
@@ -14,11 +14,15 @@ You need to be using the [Millennium patcher](https://steambrew.app/) for this t
 
 First, install the [DWMX plugin](https://steambrew.app/plugin?id=b4c58634419b) through Millennium's interface. This modifies Steam to use Windows' native compositor so we can have transparent windows.
 
-<img width="709" height="324" alt="image" src="https://github.com/user-attachments/assets/010cfcbd-a057-411e-9c32-a4649724db5c" />
+Windows that support behind-window blur are limited to ones that DWMX is capable of giving a transparent background.
+
+The easiest way to do this is through Millennium's plugin install interface. Enter b4c58634419b for DWMX.
+
+<img alt="image" src="https://github.com/user-attachments/assets/d235da5d-792b-4619-84d5-d00fadccdcc5" />
 
 Afterwards, make sure it is enabled. Steam will have to reload.
 
-<img width="423" height="174" alt="image" src="https://github.com/user-attachments/assets/d76164eb-25dc-496f-a29f-45fb7781d0f9" />
+<img alt="image" src="https://github.com/user-attachments/assets/164f646a-58cf-4c5d-a0ca-4b959cec2e2b" />
 
 Now, as long as `Transparency Effects` is enabled in Zehn, you will have transparent window backgrounds on supported windows!
 
@@ -32,13 +36,13 @@ You can probably find other software floating around that can do this, but I hav
 
 First, you need to enable the `steamwebhelper.exe` process in Windhawk. Steam is in a default exclusion list, as they took preventative measures to stop it from running on games. You will have to head to Settings, expand Advanced Settings, and click on More Advanced Settings. Add it to the inclusion list, then save and restart.
 
-<img width="886" height="614" alt="image" src="https://github.com/user-attachments/assets/2edf5459-4b83-4165-9495-b69828be4a37" />
+<img alt="image" src="https://github.com/user-attachments/assets/2edf5459-4b83-4165-9495-b69828be4a37" />
 
 ### Finding the Necessary Mod
 
 Search for the Translucent Windows mod and install it.
 
-<img width="886" height="614" alt="image" src="https://github.com/user-attachments/assets/bf70b1cb-8341-48a6-abd0-6ebcccbd1f21" />
+<img alt="image" src="https://github.com/user-attachments/assets/bf70b1cb-8341-48a6-abd0-6ebcccbd1f21" />
 
 ### Setting Up Translucent Windows Mod
 
@@ -52,7 +56,7 @@ Also, disable `Flyout Effects` and `Immersive Darkmode Titlebar`, as these are n
 
 Ensure `Extend Effects Into Entire Window` is enabled.
 
-<img width="886" height="492" alt="image" src="https://github.com/user-attachments/assets/0c7bf94d-84d1-4fcb-b5a4-a4b36831e0da" />
+<img alt="image" src="https://github.com/user-attachments/assets/0c7bf94d-84d1-4fcb-b5a4-a4b36831e0da" />
 
 #### Take It A Step Further...
 
@@ -74,4 +78,4 @@ Add `steamwebhelper.exe` to the inclusion list. Enable `Ignore Mod Inclusion/Exc
 
 And that should be all!
 
-<img width="886" height="796" alt="image" src="https://github.com/user-attachments/assets/3019618a-9b81-4cec-8790-6a9b3a873202" />
+<img alt="image" src="https://github.com/user-attachments/assets/3019618a-9b81-4cec-8790-6a9b3a873202" />
