@@ -132,6 +132,8 @@ Now that we've explained how the config works, here is the actual default config
     },
     "library": {
       "content mode": "panel",
+      "panel roundess": "2px",
+      "content roundness": "0px",
       "show add shelf": true,
       "show whats new": true
     }
@@ -183,16 +185,16 @@ Here are all options available in Zehn.
 
 #### Avatar Shape
 > Select the avatar shape.
->
-> - [x] Round
-> - [ ] Square
+
+- [x] Round
+- [ ] Square
 
 #### Scrollbar Style
 > Select the style of scrollbar.
->
-> - [x] None
-> - [ ] Windows
-> - [ ] Steam
+
+- [x] None
+- [ ] Windows
+- [ ] Steam
 
 ### Colors
 
@@ -200,43 +202,45 @@ Here are all options available in Zehn.
 > Choose your color.
 >
 > Auto mode will select either light or dark mode based on your system settings.
->
-> - [x] Auto
-> - [ ] Dark
-> - [ ] Light
+
+- [x] Auto
+- [ ] Dark
+- [ ] Light
 
 #### Transparency Effects
 > Windows and surfaces appear translucent. Enables support for Reveal and Acrylic effects.
 >
 > Allows behind-window blur when used with DWMX plugin.
->
-> - [x] On
-> - [ ] Off
+
+- [x] On
+- [ ] Off
 
 #### Show Accent Color on Window Borders
 > Show accent color on window borders when focused.
->
-> - [x] On
-> - [ ] Off
+
+- [x] On
+- [ ] Off
 
 ### Themes
 
 #### Background Color Mix
 > Adjust how much color is blended into the background.
->
-> [min: 0%] <- - -> [max: 100%]
+
+`o-------------------------------------------------`  
+`0%                                            100%`
 
 #### Foreground Color Mix
 > Adjust how much color is blended into the foreground.
->
-> [min: 0%] <- - -> [max: 100%]
+
+`o-------------------------------------------------`  
+`0%                                            100%`
 
 #### Color Space
 > Select the color space used in blending.
->
-> - [x] sRGB
-> - [ ] LAB
-> - [ ] okLAB
+
+- [x] sRGB
+- [ ] LAB
+- [ ] okLAB
 
 ## Scale and Layout
 
@@ -244,40 +248,41 @@ Here are all options available in Zehn.
 
 #### Show Tooltips
 > Show tooltips and miniprofiles in the client.
->
-> - [x] On
-> - [ ] Off
+
+- [x] On
+- [ ] Off
 
 ### Navigation
 
 #### Titlebar Size
 > Choose the size of window titlebars.
->
-> - [x] Normal
-> - [ ] Thick
+
+- [x] Normal
+- [ ] Thick
 
 #### Navbar Size
 > Choose the size of the navbar (the titlebar of the library window).
->
-> - [x] Normal
-> - [ ] Thick
+
+- [x] Normal
+- [ ] Thick
 
 #### Download Preview Width
 > Adjust the width of the download preview.
->
-> [min: 200px] <- - -> [max: 500px]
+
+`------o-------------------------------------------`  
+`200px                                        500px`
 
 #### Show Account Avatar
 > Show your avatar on the account button instead of an icon.
->
-> - [ ] On
-> - [x] Off
+
+- [ ] On
+- [x] Off
 
 #### Show URL Bar
 > Show the URL bar on internal browser tab pages.
->
-> - [x] On
-> - [ ] Off
+
+- [x] On
+- [ ] Off
 
 ### Library
 
@@ -285,21 +290,33 @@ Here are all options available in Zehn.
 > Select how content is displayed in the library.
 >
 > Presently only affects collections and showcases. WIP!
->
-> - [x] Panel
-> - [ ] Flat
+
+- [x] Panel
+- [ ] Flat
+
+#### Panel Roundness
+> Adjust the corner roundness of panels.
+
+`------------------------o-------------------------`  
+`0px                                            8px`
+
+#### Content Roundness
+> Adjust the corner roundness of content.
+
+`o-------------------------------------------------`  
+`0px                                            8px`
 
 #### Show Add Shelf
 > Show the Add Shelf panel.
->
-> - [x] On
-> - [ ] Off
+
+- [x] On
+- [ ] Off
 
 #### Show What's New
 > Show the What's New panel.
->
-> - [x] On
-> - [ ] Off
+
+- [x] On
+- [ ] Off
 
 ## Features
 
@@ -309,24 +326,24 @@ Here are all options available in Zehn.
 > Display your waifu on the library.
 >
 >List your waifus directly in `waifus.json` within the skin folder or in `/waifus/waifus.json` within the Steam loopback directory.
->
-> - [x] On
-> - [ ] Off
+
+- [x] On
+- [ ] Off
 
 #### Waifu Position
 > Select where your waifu is placed.
->
-> - [ ] Top
-> - [ ] Bottom
-> - [ ] Left
-> - [ ] Right
-> - [ ] Top Left
-> - [ ] Top Right
-> - [ ] Bottom Left
-> - [x] Bottom Right
+
+- [ ] Top
+- [ ] Bottom
+- [ ] Left
+- [ ] Right
+- [ ] Top Left
+- [ ] Top Right
+- [ ] Bottom Left
+- [x] Bottom Right
 
 #### Waifu Presence
 > Select what your waifu does when you leave or come back to Steam.
->
-> - [ ] Stay
-> - [x] Fade
+
+- [ ] Stay
+- [x] Fade
