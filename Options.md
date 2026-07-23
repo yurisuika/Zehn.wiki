@@ -142,7 +142,8 @@ Now that we've explained how the config works, here is the actual default config
     "waifu": {
       "display waifu": true,
       "waifu position": "bottom right",
-      "waifu presence": "fade"
+      "waifu presence": "fade",
+      "waifu scale": "100%"
     }
   }
 }
@@ -343,7 +344,13 @@ Here are all options available in Zehn.
 - [x] Bottom Right
 
 #### Waifu Presence
-> Select what your waifu does when you leave or come back to Steam.
+> Select what your waifu does when Steam is focused.
 
 - [ ] Stay
 - [x] Fade
+
+#### Waifu Scale
+> Adjust the scale of your waifu.
+
+`-------------------------------------------------0`  
+`0%                                            100%`
