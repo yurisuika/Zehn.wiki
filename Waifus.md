@@ -28,12 +28,12 @@ The JSON contains a simple array. Every entry is a waifu waiting for you.
 
 ```
 [
-  "/waifus/lain.png",
-  "https://steamloopback.host/waifus/lain.png"
+  "/waifus/waifu.png",
+  "https://steamloopback.host/waifus/waifu.png"
 ]
 ```
 
-In the default examples, both point to the same location at `C:\Program Files (x86)\Steam\steamui\waifus\lain.png` (depending on your installation).
+In the default examples, both the relative directory and full URL would point to the same location at `C:\Program Files (x86)\Steam\steamui\waifus\waifu.png`.
 
 > [!IMPORTANT]
 > Please note that if you are using Millennium 3.x you cannot use a relative directory, as in this version themes are hosted outside of the Steam loopback host.
