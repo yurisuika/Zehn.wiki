@@ -52,3 +52,5 @@ Add as many images as you like! One will be randomly chosen every time the libra
 ### Additional Behavior
 
 Read up more on the [options](https://github.com/yurisuika/Zehn/wiki/Options#waifu) for additional behavior.
+
+You can adjust both the position and scale of your waifu from the theme options, but it is planned to move these options into the waifu list so you may set these per entry.
