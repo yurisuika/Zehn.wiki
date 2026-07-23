@@ -42,12 +42,12 @@ These both would point to a PNG at `C:\Program Files (x86)\Steam\steamui\waifus\
 > [!IMPORTANT]
 > Please note that if you are using Millennium 3.x you cannot use a relative directory for images in the Steam loopback host, as in this version themes are hosted outside of it.
 
-<img alt="image" src="https://github.com/user-attachments/assets/57ff4146-b5a7-48b2-96f5-ccd93ac9461c" />
-
 > [!TIP]
 > You can convert your image to a data URI and store it directly as an entry in `waifus.json`.
 >
-> This may not fare well with images of substantial size. For example, my personal 512x512 Lain PNG comes out to a 300k character data URI.
+> However, this may not fare well with images of substantial size. For example, my personal 512x512 Lain PNG comes out to a 300k character data URI.
+
+<img alt="image" src="https://github.com/user-attachments/assets/57ff4146-b5a7-48b2-96f5-ccd93ac9461c" />
 
 ### Additional Behavior
 
