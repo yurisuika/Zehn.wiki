@@ -352,5 +352,5 @@ Here are all options available in Zehn.
 #### Waifu Scale
 > Adjust the scale of your waifu.
 
-`-------------------------------------------------0`  
+`-------------------------------------------------o`  
 `0%                                            100%`
