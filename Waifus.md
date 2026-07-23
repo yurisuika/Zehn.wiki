@@ -12,19 +12,21 @@ The first step to bringing your waifu home is to make a choice (of course!).
 
 ## Choosing Your Waifus
 
-To get past some limitations and ensure results are pretty similar on your system, Zehn now uses JSON to store a list of images. You may list your waifus in this JSON array stored at `~/waifus.json` within the skin.
+Your waifus may be added to `~/waifus.json` within the skin.
 
-Because Millennium replaces skins with its update feature, Zehn also first checks for a JSON stored at `https://steamloopback.host/waifus/waifus.json`. You can safely configure your waifus here and update your skin whether on SFP or Millennium without having to back up anything.
+Because Millennium overwrites skins with its update feature, this makes configuration impractical within the skin itself. So, Zehn first checks for a JSON stored at `https://steamloopback.host/waifus/waifus.json`.
 
 ### Where the Hell Is That?
 
-Steam uses `C:\Program Files (x86)\Steam\steamui` as its loopback host root directory on Windows by default. This will vary depending on your installation location and OS.
+Steam uses `C:\Program Files (x86)\Steam\steamui` as its loopback host root directory on Windows by default. This will vary depending on your installation location and OS. Basically, Steam is a webpage being hosted on your system.
 
 So, `https://steamloopback.host/waifus/waifus.json` would be at `C:\Program Files (x86)\Steam\steamui\waifus\waifus.json` in this case.
 
+It is highly recommended to copy `waifus.json` to here so you may safely configure your waifus and update your skin without risk of your configuration being overwritten. Even if using SFP, you will find this advantageous.
+
 ### Adding Waifus
 
-The JSON contains a simple array. Every entry is a waifu waiting for you.
+The JSON contains a simple array of URL strings that point the images you want to use. Every entry is a potential waifu waiting for you. Add as many images as you like! One will be randomly chosen every time the library window is loaded.
 
 ```
 [
@@ -33,16 +35,14 @@ The JSON contains a simple array. Every entry is a waifu waiting for you.
 ]
 ```
 
-In the default examples, both the relative directory and full URL would point to the same location at `C:\Program Files (x86)\Steam\steamui\waifus\waifu.png`.
+The first entry is a relative path to a PNG within the Steam loopback host. The second is a full URL corresponding to that same path.
+
+These both would point to a PNG at `C:\Program Files (x86)\Steam\steamui\waifus\waifu.png`. As long as you have an image somewhere within the `steamui` folder, it is being hosted. Of course, you can use images hosted on the internet or within your home network as well.
 
 > [!IMPORTANT]
-> Please note that if you are using Millennium 3.x you cannot use a relative directory, as in this version themes are hosted outside of the Steam loopback host.
+> Please note that if you are using Millennium 3.x you cannot use a relative directory for images in the Steam loopback host, as in this version themes are hosted outside of it.
 
 <img alt="image" src="https://github.com/user-attachments/assets/57ff4146-b5a7-48b2-96f5-ccd93ac9461c" />
-
-Of course, you are not limited to using images hosted within the Steam loopback directory. You can use anything hosted on the web or on your home network, as long as it is being served somehow.
-
-Add as many images as you like! One will be randomly chosen every time the library window is loaded.
 
 > [!TIP]
 > You can convert your image to a data URI and store it directly as an entry in `waifus.json`.
@@ -53,4 +53,4 @@ Add as many images as you like! One will be randomly chosen every time the libra
 
 Read up more on the [options](https://github.com/yurisuika/Zehn/wiki/Options#waifu) for additional behavior.
 
-You can adjust both the position and scale of your waifu from the theme options, but it is planned to move these options into the waifu list so you may set these per entry.
+You can adjust both the position and scale of your waifus globally from the theme options presently, but it is planned to move these options into the waifu list so you may set these per entry.
