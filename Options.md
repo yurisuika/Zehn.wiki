@@ -105,6 +105,7 @@ Now that we've explained how the config works, here is the actual default config
 {
   "personalization": {
     "appearance": {
+      "avatar frame": false,
       "avatar shape": "round",
       "scrollbar style": "hidden"
     },
@@ -132,7 +133,7 @@ Now that we've explained how the config works, here is the actual default config
     },
     "library": {
       "content mode": "panel",
-      "panel roundess": "2px",
+      "panel roundness": "2px",
       "content roundness": "0px",
       "show add shelf": true,
       "show whats new": true
@@ -183,6 +184,12 @@ Here are all options available in Zehn.
 ## Personalization
 
 ### Appearance
+
+#### Avatar Frame
+> Show frames on avatars.
+
+- [x] On
+- [ ] Off
 
 #### Avatar Shape
 > Select the avatar shape.
