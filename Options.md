@@ -260,6 +260,18 @@ Here are all options available in Zehn.
 - [x] On
 - [ ] Off
 
+#### Panel Roundness
+> Adjust the corner roundness of panels.
+
+`------------------------o-------------------------`  
+`0px                                            8px`
+
+#### Content Roundness
+> Adjust the corner roundness of content.
+
+`o-------------------------------------------------`  
+`0px                                            8px`
+
 ### Navigation
 
 #### Titlebar Size
@@ -302,18 +314,6 @@ Here are all options available in Zehn.
 - [x] Panel
 - [ ] Flat
 
-#### Panel Roundness
-> Adjust the corner roundness of panels.
-
-`------------------------o-------------------------`  
-`0px                                            8px`
-
-#### Content Roundness
-> Adjust the corner roundness of content.
-
-`o-------------------------------------------------`  
-`0px                                            8px`
-
 #### Show Add Shelf
 > Show the Add Shelf panel.
 
@@ -325,6 +325,16 @@ Here are all options available in Zehn.
 
 - [x] On
 - [ ] Off
+
+### Chat
+
+#### Embed Size
+> Adjust the size of chat embed panels.
+>
+> Embeds dynamically resize based on the width of the chat window, but are limited in width/height by this constraint.
+
+`------------------------o-------------------------`  
+`256px                                       1024px`
 
 ## Features
 
