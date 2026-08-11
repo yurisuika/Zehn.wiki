@@ -122,7 +122,9 @@ Now that we've explained how the config works, here is the actual default config
   },
   "scale and layout": {
     "general": {
-      "show tooltips": true
+      "show tooltips": true,
+      "panel roundness": "0px",
+      "content roundness": "2px"
     },
     "navigation": {
       "titlebar size": "normal",
@@ -133,10 +135,11 @@ Now that we've explained how the config works, here is the actual default config
     },
     "library": {
       "content mode": "panel",
-      "panel roundness": "2px",
-      "content roundness": "0px",
       "show add shelf": true,
       "show whats new": true
+    },
+    "chat": {
+      "embed size": "640px",
     }
   },
   "features": {
