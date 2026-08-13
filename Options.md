@@ -124,7 +124,7 @@ Now that we've explained how the config works, here is the actual default config
     "general": {
       "show tooltips": true,
       "panel roundness": "0px",
-      "content roundness": "2px"
+      "content roundness": "0px"
     },
     "navigation": {
       "titlebar size": "normal",
@@ -266,7 +266,7 @@ Here are all options available in Zehn.
 #### Panel Roundness
 > Adjust the corner roundness of panels.
 
-`------------------------o-------------------------`  
+`o-------------------------------------------------`  
 `0px                                            8px`
 
 #### Content Roundness
