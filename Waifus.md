@@ -35,11 +35,11 @@ The JSON contains a simple array of URL strings that point the images you want t
 ]
 ```
 
-The first entry is a relative path to a PNG within the Steam loopback host. The second is a full URL corresponding to that same path.
+The default examples show how to point to the same image from either a relative path or a full URL within the Steam loopback host. The first entry is a relative path. The second is a full URL. Both are the same image!
 
-These both would point to a PNG at `C:\Program Files (x86)\Steam\steamui\waifus\waifu.png`. As long as you have an image somewhere within the `steamui` folder, it is being hosted. Of course, you can use images hosted on the internet or within your home network as well.
+Where is this pointing to? A PNG at `C:\Program Files (x86)\Steam\steamui\waifus\waifu.png`. As long as you have an image somewhere within the `steamui` folder, it is being hosted. Of course, you can use images hosted on the internet or within your home network as well.
 
-> [!IMPORTANT]
+> [!WARNING]
 > Please note that if you are using Millennium 3.x you cannot use a relative directory for images in the Steam loopback host, as in this version themes are hosted outside of it.
 
 > [!TIP]
