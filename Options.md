@@ -311,8 +311,6 @@ Here are all options available in Zehn.
 
 #### Content Mode
 > Select how content is displayed in the library.
->
-> Presently only affects collections and showcases. WIP!
 
 - [x] Panel
 - [ ] Flat
