@@ -135,6 +135,7 @@ Now that we've explained how the config works, here is the actual default config
     },
     "library": {
       "content mode": "panel",
+      "card scaling": "auto",
       "show add shelf": true,
       "show whats new": true
     },
@@ -314,6 +315,14 @@ Here are all options available in Zehn.
 
 - [x] Panel
 - [ ] Flat
+
+#### Card Scaling
+> Select how cards are sized and positioned in the library grid.
+>
+> Auto sizing may conflict with Steam's forced layout.
+
+- [x] Auto
+- [ ] Fixed
 
 #### Show Add Shelf
 > Show the Add Shelf panel.
