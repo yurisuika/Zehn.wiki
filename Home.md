@@ -1,3 +1,5 @@
 # Welcome to the Zehn wiki!
 
-![zehn](https://raw.githubusercontent.com/yurisuika/Zehn/refs/heads/assets/header.gif)
+This details the settings and features of Zehn.
+
+If you need support, see the links at the bottom of the README!
